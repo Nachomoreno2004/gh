@@ -81,3 +81,9 @@ body {
 @media (prefers-reduced-motion: reduce) {
  .card { transition: none; }
 }
+.card:hover img {
+ animation: pulse 1s infinite;
+}
+.boton:hover {
+ background: #370dd1;
+}
