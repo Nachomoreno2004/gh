@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>practica00</title>
+    <style>
+        .rojo{
+            color: red;
+        }
+        .negrita{
+            color: black;
+            font-weight: bold;
+        }
+        p::first-letter{
+            font-size: 4em;
+        }
+        a:hover{
+            text-decoration: overline;
+            background-color: rgb(194, 221, 194);
+        }
+        a:visited{
+            background-image: url("https://picsum.photos/seed/picsum/200/300");
+            text-decoration: line-through;
+        }
+        input:focus{
+            border: 5px solid blue;
+        }
+       
+    </style>
+</head>
+<body>
+    <p class="rojo negrita">Esto esta en rojo y negrita</p>
+    <p>
+        <a href="https://xataca.com">Una web tecnológica</a>
+    </p>
+    <form action="" method="post" enctype="multipart/form-data">
+        <label for="fecha">Fecha:</label>
+        <input type="date" name="fecha" id="fecha">
+        <label for="correo">Email:</label>
+        <input type="email" name="correo" id="correo">
+    </form>
+    <div style="height: 200px; border: 1px solid black;">
+        <div style="height: 50vh; border: 1px solid red;">
+        </div>
+    </div>
+</body>
+</html>
